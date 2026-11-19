@@ -7,6 +7,7 @@
 **Design**
 
 - [LMS — System Design](System-Design)
+- [LMS — UI guidelines](Ui-Guidelines)
 
 **API**
 

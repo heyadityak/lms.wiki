@@ -15,6 +15,7 @@ Source code: https://github.com/heyadityak/lms
 ### Design
 
 - [LMS — System Design](System-Design)
+- [LMS — UI guidelines](Ui-Guidelines)
 
 ### API
 
